@@ -1,12 +1,13 @@
 college_id,name,city,state,region,size,enrollment,url
-101,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,18415,https://www.gatech.edu
-102,Harvey Mudd College,Claremont,CA,West,Small,920,https://www.hmc.edu
-103,University of Michigan,Ann Arbor,MI,Midwest,Large,32695,https://umich.edu
-104,Worcester Polytechnic Institute,Worcester,MA,Northeast,Medium,5400,https://www.wpi.edu
-105,University of Texas at Austin,Austin,TX,Southwest,Large,41309,https://www.utexas.edu
-106,Purdue University,West Lafayette,IN,Midwest,Large,43417,https://www.purdue.edu
-107,University of Washington,Seattle,WA,West,Large,52338,https://www.washington.edu
-108,Rice University,Houston,TX,Southwest,Small,4776,https://www.rice.edu
-109,Colorado School of Mines,Golden,CO,West,Medium,6371,https://www.mines.edu
-10,Georgia Tech,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu
-11,Olin College of Engineering,Needham,MA,Northeast,Small,400,https://www.olin.edu
+1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu
+2,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu
+3,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,16000,https://www.cmu.edu
+4,Purdue University,West Lafayette,IN,Midwest,Large,52000,https://www.purdue.edu
+5,California Institute of Technology,Pasadena,CA,West,Small,2400,https://www.caltech.edu
+6,Cornell University,Ithaca,NY,Northeast,Large,25000,https://www.cornell.edu
+7,Michigan Technological University,Houghton,MI,Midwest,Medium,7200,https://www.mtu.edu
+8,New Jersey Institute of Technology,Newark,NJ,Northeast,Medium,12500,https://www.njit.edu
+9,Arizona State University,Tempe,AZ,Southwest,Large,79000,https://www.asu.edu
+10,University of Washington,Seattle,WA,West,Large,55000,https://www.washington.edu
+11,University of Colorado Boulder,Boulder,CO,West,Large,37000,https://www.colorado.edu
+12,Northeastern University,Boston,MA,Northeast,Large,36000,https://www.northeastern.edu

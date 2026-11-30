@@ -8,3 +8,5 @@ college_id,name,city,state,region,size,enrollment,url
 107,University of Washington,Seattle,WA,West,Large,52338,https://www.washington.edu
 108,Rice University,Houston,TX,Southwest,Small,4776,https://www.rice.edu
 109,Colorado School of Mines,Golden,CO,West,Medium,6371,https://www.mines.edu
+10,Georgia Tech,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu
+11,Olin College of Engineering,Needham,MA,Northeast,Small,400,https://www.olin.edu

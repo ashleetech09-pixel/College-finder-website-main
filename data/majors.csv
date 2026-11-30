@@ -1,28 +1,36 @@
 college_id,major
-101,Engineering
-101,Computer Science
-101,Business
-102,Engineering
-102,Computer Science
-102,Physics
-103,Engineering
-103,Business
-103,Psychology
-104,Engineering
-104,Robotics
-104,Computer Science
-105,Engineering
-105,Business
-105,Biology
-106,Engineering
-106,Computer Science
-106,Robotics
-107,Computer Science
-107,Engineering
-107,Biology
-108,Computer Science
-108,Engineering
-108,Physics
-109,Engineering
-109,Computer Science
-109,Physics
+1,Engineering
+1,Computer Science
+1,Robotics
+1,Physics
+2,Engineering
+2,Computer Science
+2,Robotics
+3,Computer Science
+3,Robotics
+3,Engineering
+4,Engineering
+4,Robotics
+4,Computer Science
+5,Physics
+5,Engineering
+5,Computer Science
+6,Engineering
+6,Computer Science
+6,Robotics
+7,Engineering
+7,Robotics
+7,Computer Science
+8,Engineering
+8,Robotics
+8,Computer Science
+9,Engineering
+9,Robotics
+9,Computer Science
+10,Computer Science
+10,Engineering
+11,Engineering
+11,Physics
+12,Engineering
+12,Computer Science
+12,Robotics

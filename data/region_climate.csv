@@ -1,0 +1,9 @@
+state,region,climate_tag,avg_winter_f,avg_summer_f
+GA,Southeast,Warm & Humid,46,80
+CA,West,Warm & Dry,56,75
+MI,Midwest,Cold & Four-Season,25,71
+MA,Northeast,Cold & Four-Season,28,72
+TX,Southwest,Hot & Sunny,51,85
+IN,Midwest,Cold & Four-Season,29,74
+WA,West,Cool & Rainy,42,66
+CO,West,Cold & Four-Season,32,73

@@ -1,5 +1,4 @@
 college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor
-college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor
 1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu,60156,Top 10,Vibrant & Active,Very High
 2,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu,12852,Top 25,Greek & Athletics,Very High
 3,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,16000,https://www.cmu.edu,62260,Top 25,City-Integrated,Very High

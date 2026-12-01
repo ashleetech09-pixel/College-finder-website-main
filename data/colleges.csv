@@ -1,13 +1,14 @@
-college_id,name,city,state,region,size,enrollment,url
-1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu
-2,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu
-3,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,16000,https://www.cmu.edu
-4,Purdue University,West Lafayette,IN,Midwest,Large,52000,https://www.purdue.edu
-5,California Institute of Technology,Pasadena,CA,West,Small,2400,https://www.caltech.edu
-6,Cornell University,Ithaca,NY,Northeast,Large,25000,https://www.cornell.edu
-7,Michigan Technological University,Houghton,MI,Midwest,Medium,7200,https://www.mtu.edu
-8,New Jersey Institute of Technology,Newark,NJ,Northeast,Medium,12500,https://www.njit.edu
-9,Arizona State University,Tempe,AZ,Southwest,Large,79000,https://www.asu.edu
-10,University of Washington,Seattle,WA,West,Large,55000,https://www.washington.edu
-11,University of Colorado Boulder,Boulder,CO,West,Large,37000,https://www.colorado.edu
-12,Northeastern University,Boston,MA,Northeast,Large,36000,https://www.northeastern.edu
+college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor
+college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor
+1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu,60156,Top 10,Vibrant & Active,Very High
+2,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu,12852,Top 25,Greek & Athletics,Very High
+3,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,16000,https://www.cmu.edu,62260,Top 25,City-Integrated,Very High
+4,Purdue University,West Lafayette,IN,Midwest,Large,52000,https://www.purdue.edu,9992,Top 50,Greek & Athletics,High
+5,California Institute of Technology,Pasadena,CA,West,Small,2400,https://www.caltech.edu,63255,Top 10,Quiet & Tight-Knit,Very High
+6,Cornell University,Ithaca,NY,Northeast,Large,25000,https://www.cornell.edu,65204,Top 25,Vibrant & Active,Very High
+7,Michigan Technological University,Houghton,MI,Midwest,Medium,7200,https://www.mtu.edu,18668,Top 100,Quiet & Tight-Knit,High
+8,New Jersey Institute of Technology,Newark,NJ,Northeast,Medium,12500,https://www.njit.edu,19248,Top 100,City-Integrated,High
+9,Arizona State University,Tempe,AZ,Southwest,Large,79000,https://www.asu.edu,12051,Top 100,Vibrant & Active,Moderate
+10,University of Washington,Seattle,WA,West,Large,55000,https://www.washington.edu,12643,Top 50,City-Integrated,High
+11,University of Colorado Boulder,Boulder,CO,West,Large,37000,https://www.colorado.edu,14242,Top 100,Vibrant & Active,High
+12,Northeastern University,Boston,MA,Northeast,Large,36000,https://www.northeastern.edu,63141,Top 50,City-Integrated,High

@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -9,16 +9,21 @@
 <body>
   <header>
     <h1>College Finder</h1>
-    <p>Filter colleges by region, climate, major, and size.</p>
+    <p>Filter colleges by region, climate, major, size, tuition, ranking, campus life, and course rigor.</p>
   </header>
 
   <main>
     <section id="filters">
-      <input type="text" id="search-input" placeholder="Search (e.g., small college with robotics)..." />
+      <input type="text" id="search-input" placeholder="Search (e.g., small college with robotics under $25k)..." />
       <select id="region-filter"><option value="">All Regions</option></select>
       <select id="climate-filter"><option value="">All Climates</option></select>
-      <select id="major-filter"><option value="">All Majors</option></select>
+      <select id="major-filter"><option value="">All Majors &amp; Disciplines</option></select>
       <select id="size-filter"><option value="">All Sizes</option></select>
+      <select id="ranking-filter"><option value="">All Rankings</option></select>
+      <select id="campus-life-filter"><option value="">All Campus Life</option></select>
+      <select id="rigor-filter"><option value="">All Course Rigor</option></select>
+      <input type="number" id="max-tuition-filter" min="0" step="500" placeholder="Max annual tuition ($)" />
+      <button type="button" id="reset-filters-btn">Reset Filters</button>
     </section>
 
     <section id="results"></section>
@@ -27,17 +32,3 @@
   <script src="app.js"></script>
 </body>
 </html>
-
-  
-
-
-
-
-
-
-
-
-
-
-
- 

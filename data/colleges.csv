@@ -1,13 +1,51 @@
-college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor
-1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu,60156,Top 10,Vibrant & Active,Very High
-2,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,47000,https://www.gatech.edu,12852,Top 25,Greek & Athletics,Very High
-3,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,16000,https://www.cmu.edu,62260,Top 25,City-Integrated,Very High
-4,Purdue University,West Lafayette,IN,Midwest,Large,52000,https://www.purdue.edu,9992,Top 50,Greek & Athletics,High
-5,California Institute of Technology,Pasadena,CA,West,Small,2400,https://www.caltech.edu,63255,Top 10,Quiet & Tight-Knit,Very High
-6,Cornell University,Ithaca,NY,Northeast,Large,25000,https://www.cornell.edu,65204,Top 25,Vibrant & Active,Very High
-7,Michigan Technological University,Houghton,MI,Midwest,Medium,7200,https://www.mtu.edu,18668,Top 100,Quiet & Tight-Knit,High
-8,New Jersey Institute of Technology,Newark,NJ,Northeast,Medium,12500,https://www.njit.edu,19248,Top 100,City-Integrated,High
-9,Arizona State University,Tempe,AZ,Southwest,Large,79000,https://www.asu.edu,12051,Top 100,Vibrant & Active,Moderate
-10,University of Washington,Seattle,WA,West,Large,55000,https://www.washington.edu,12643,Top 50,City-Integrated,High
-11,University of Colorado Boulder,Boulder,CO,West,Large,37000,https://www.colorado.edu,14242,Top 100,Vibrant & Active,High
-12,Northeastern University,Boston,MA,Northeast,Large,36000,https://www.northeastern.edu,63141,Top 50,City-Integrated,High
+college_id,name,city,state,region,size,enrollment,url,tuition_annual,ranking_tier,campus_life,course_rigor,admission_rate
+1,Massachusetts Institute of Technology,Cambridge,MA,Northeast,Medium,11900,https://www.mit.edu,60156,Top 10,Vibrant & Active,Very High,4.6
+2,Princeton University,Princeton,NJ,Northeast,Medium,5600,https://www.princeton.edu,62400,Top 10,Quiet & Tight-Knit,Very High,4.4
+3,Harvard University,Cambridge,MA,Northeast,Medium,7100,https://www.harvard.edu,61676,Top 10,Vibrant & Active,Very High,3.7
+4,Stanford University,Stanford,CA,West,Medium,7800,https://www.stanford.edu,65127,Top 10,Vibrant & Active,Very High,3.8
+5,Yale University,New Haven,CT,Northeast,Medium,6800,https://www.yale.edu,67250,Top 10,Vibrant & Active,Very High,4.5
+6,California Institute of Technology,Pasadena,CA,West,Small,1000,https://www.caltech.edu,65898,Top 10,Quiet & Tight-Knit,Very High,3.8
+7,University of Chicago,Chicago,IL,Midwest,Medium,7600,https://www.uchicago.edu,67446,Top 10,City-Integrated,Very High,4.5
+8,Duke University,Durham,NC,Southeast,Medium,6600,https://www.duke.edu,66325,Top 10,Greek & Athletics,Very High,4.7
+9,Johns Hopkins University,Baltimore,MD,Northeast,Medium,6100,https://www.jhu.edu,64730,Top 10,City-Integrated,Very High,6.1
+10,Northwestern University,Evanston,IL,Midwest,Medium,8800,https://www.northwestern.edu,67230,Top 10,Vibrant & Active,Very High,7.5
+11,University of Pennsylvania,Philadelphia,PA,Northeast,Medium,10000,https://www.upenn.edu,68686,Top 10,City-Integrated,Very High,5.8
+12,Cornell University,Ithaca,NY,Northeast,Large,16000,https://www.cornell.edu,68380,Top 25,Greek & Athletics,Very High,9.2
+13,Brown University,Providence,RI,Northeast,Medium,7700,https://www.brown.edu,68612,Top 25,Vibrant & Active,High,5.6
+14,Dartmouth College,Hanover,NH,Northeast,Small,4500,https://home.dartmouth.edu,68019,Top 25,Greek & Athletics,High,5.8
+15,Columbia University,New York,NY,Northeast,Medium,9000,https://www.columbia.edu,71170,Top 25,City-Integrated,Very High,4.2
+16,University of California Berkeley,Berkeley,CA,West,Large,33000,https://www.berkeley.edu,16832,Top 25,Vibrant & Active,Very High,10.5
+17,Rice University,Houston,TX,Southwest,Small,4500,https://www.rice.edu,60709,Top 25,Quiet & Tight-Knit,Very High,8.0
+18,University of California Los Angeles,Los Angeles,CA,West,Large,33000,https://www.ucla.edu,15154,Top 25,Vibrant & Active,Very High,10.8
+19,Vanderbilt University,Nashville,TN,Southeast,Medium,7200,https://www.vanderbilt.edu,67498,Top 25,Greek & Athletics,High,4.6
+20,Carnegie Mellon University,Pittsburgh,PA,Northeast,Medium,7500,https://www.cmu.edu,65636,Top 25,City-Integrated,Very High,12.3
+21,University of Michigan Ann Arbor,Ann Arbor,MI,Midwest,Large,33700,https://umich.edu,18346,Top 25,Greek & Athletics,Very High,16.1
+22,University of Notre Dame,Notre Dame,IN,Midwest,Medium,8900,https://www.nd.edu,65025,Top 25,Greek & Athletics,High,11.3
+23,Washington University in St. Louis,St. Louis,MO,Midwest,Medium,8200,https://wustl.edu,65790,Top 25,Vibrant & Active,Very High,12.2
+24,Emory University,Atlanta,GA,Southeast,Medium,7300,https://www.emory.edu,64280,Top 25,Vibrant & Active,High,9.0
+25,Georgetown University,Washington,DC,Northeast,Medium,7900,https://www.georgetown.edu,68016,Top 25,City-Integrated,High,13.5
+26,University of North Carolina at Chapel Hill,Chapel Hill,NC,Southeast,Large,20700,https://www.unc.edu,9020,Top 50,Greek & Athletics,High,16.7
+27,University of Virginia,Charlottesville,VA,Southeast,Large,17600,https://www.virginia.edu,22323,Top 50,Greek & Athletics,High,16.9
+28,University of Southern California,Los Angeles,CA,West,Large,21000,https://www.usc.edu,71647,Top 50,Greek & Athletics,High,12.6
+29,University of California San Diego,La Jolla,CA,West,Large,34900,https://ucsd.edu,16815,Top 50,Vibrant & Active,Very High,24.7
+30,University of Florida,Gainesville,FL,Southeast,Large,35600,https://www.ufl.edu,6381,Top 50,Greek & Athletics,High,24.0
+31,University of Texas at Austin,Austin,TX,Southwest,Large,42800,https://www.utexas.edu,11678,Top 50,Greek & Athletics,Very High,22.2
+32,Georgia Institute of Technology,Atlanta,GA,Southeast,Large,19500,https://www.gatech.edu,12852,Top 50,City-Integrated,Very High,12.8
+33,New York University,New York,NY,Northeast,Large,29700,https://www.nyu.edu,62796,Top 50,City-Integrated,High,9.1
+34,University of California Davis,Davis,CA,West,Large,31700,https://www.ucdavis.edu,15804,Top 50,Quiet & Tight-Knit,High,41.9
+35,University of California Irvine,Irvine,CA,West,Large,29500,https://uci.edu,14737,Top 50,Vibrant & Active,High,25.8
+36,Boston College,Chestnut Hill,MA,Northeast,Medium,9600,https://www.bc.edu,70702,Top 50,Greek & Athletics,High,14.0
+37,Tufts University,Medford,MA,Northeast,Medium,6800,https://www.tufts.edu,70704,Top 50,Vibrant & Active,Very High,10.1
+38,University of Illinois Urbana-Champaign,Champaign,IL,Midwest,Large,36200,https://illinois.edu,17634,Top 50,Greek & Athletics,Very High,38.1
+39,University of Wisconsin-Madison,Madison,WI,Midwest,Large,36900,https://www.wisc.edu,11606,Top 50,Greek & Athletics,High,43.3
+40,University of California Santa Barbara,Santa Barbara,CA,West,Large,23400,https://www.ucsb.edu,15385,Top 50,Vibrant & Active,High,27.9
+41,Ohio State University,Columbus,OH,Midwest,Large,46000,https://www.osu.edu,13244,Top 50,Greek & Athletics,High,51.0
+42,Boston University,Boston,MA,Northeast,Large,18500,https://www.bu.edu,68102,Top 50,City-Integrated,High,13.0
+43,Rutgers University-New Brunswick,New Brunswick,NJ,Northeast,Large,36300,https://www.rutgers.edu,17239,Top 50,Vibrant & Active,High,65.0
+44,University of Maryland College Park,College Park,MD,Northeast,Large,30700,https://www.umd.edu,11809,Top 50,Greek & Athletics,High,44.8
+45,University of Washington,Seattle,WA,West,Large,39000,https://www.washington.edu,12973,Top 50,City-Integrated,Very High,39.0
+46,Northeastern University,Boston,MA,Northeast,Large,16000,https://www.northeastern.edu,66162,Top 50,City-Integrated,High,5.6
+47,Purdue University,West Lafayette,IN,Midwest,Large,39100,https://www.purdue.edu,9992,Top 50,Greek & Athletics,Very High,53.3
+48,University of Rochester,Rochester,NY,Northeast,Medium,6800,https://www.rochester.edu,66670,Top 50,Quiet & Tight-Knit,High,35.9
+49,Lehigh University,Bethlehem,PA,Northeast,Medium,5800,https://www1.lehigh.edu,64980,Top 50,Greek & Athletics,High,29.0
+50,University of Georgia,Athens,GA,Southeast,Large,31500,https://www.uga.edu,11440,Top 50,Greek & Athletics,High,37.2

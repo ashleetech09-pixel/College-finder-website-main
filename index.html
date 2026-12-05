@@ -13,8 +13,12 @@
   </header>
 
   <main>
-    <section id="filters">
-      <input type="text" id="search-input" placeholder="Search (e.g., small college with robotics under $25k)..." />
+    <section id="filters" aria-label="College filters">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search (e.g., small college with robotics under $25k)..."
+      />
       <select id="region-filter"><option value="">All Regions</option></select>
       <select id="climate-filter"><option value="">All Climates</option></select>
       <select id="major-filter"><option value="">All Majors &amp; Disciplines</option></select>
@@ -25,7 +29,7 @@
       <button id="reset-btn" type="button">Reset Filters</button>
     </section>
 
-    <section id="results"></section>
+    <section id="results" aria-live="polite"></section>
   </main>
 
   <script src="app.js"></script>

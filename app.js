@@ -29,11 +29,15 @@ const CAMPUS_LIFE_CLUES = {
   Quiet: ["quiet", "focused", "academic priority", "studious"]
 };
 
-function parseCSV(text) {
-  const lines = text.split("
-").map(line => line.trim()).filter(line => line.length > 0);
+function parseCSV(text) { 
+  const lines = text.split(/?
+/).map(line => line.trim()).filter(line => line.length > 0);
   if (lines.length === 0) return [];
-  const headers = lines[0].split(",").map(h => h.trim());
+  
+  // Clean potential BOM markers and whitespaces from headers
+  const headers = lines[0].split(",").map(h => h.trim().replace(/^﻿/, ""));
+  console.log("Parsed Headers:", headers);
+
   return lines.slice(1).map(line => {
     const values = [];
     let current = "";
@@ -52,9 +56,10 @@ function parseCSV(text) {
     values.push(current.trim());
     const obj = {};
     headers.forEach((header, index) => {
-      obj[header] = values[index] || "";
+      // Fallback in case of mismatched comma counts
+      obj[header] = values[index] !== undefined ? values[index].replace(/^"|"$/g, '').trim() : "";
     });
-    return obj;
+    return obj; 
   });
 }
 
@@ -65,7 +70,7 @@ function parseMaxTuitionFromQuery(query) {
     /<\s*\$?(\d+)\s*k/i,
     /under\s*\$?(\d+)/i,
     /below\s*\$?(\d+)/i,
-    /<\s*\$?(\d+)/i
+    /<\s*\$?(\d+)/
   ];
   for (const pattern of patterns) {
     const match = query.match(pattern);
@@ -73,7 +78,7 @@ function parseMaxTuitionFromQuery(query) {
       const value = parseInt(match[1]);
       return value < 1000 ? value * 1000 : value;
     }
-  }
+  } 
   return null;
 }
 
@@ -100,12 +105,20 @@ function extractQueryClues(query) {
 let allColleges = [];
 
 async function init() {
+  const resultsContainer = document.getElementById('results');
   try {
+    resultsContainer.innerHTML = '<p class="no-results">Loading CSV datasets...</p>';
+    
     const [collegesRes, majorsRes, climateRes] = await Promise.all([
       fetch('data/colleges.csv'),
       fetch('data/majors.csv'),
       fetch('data/region_climate.csv')
     ]);
+
+    if (!collegesRes.ok || !majorsRes.ok || !climateRes.ok) {
+      throw new Error(`Failed to fetch one or more CSVs. Statuses: Colleges=${collegesRes.status}, Majors=${majorsRes.status}, Climate=${climateRes.status}`);
+    }
+
     const collegesText = await collegesRes.text();
     const majorsText = await majorsRes.text();
     const climateText = await climateRes.text();
@@ -114,23 +127,41 @@ async function init() {
     const majors = parseCSV(majorsText);
     const climates = parseCSV(climateText);
 
+    console.log("Sample college:", colleges[0]);
+    console.log("Sample major:", majors[0]);
+    console.log("Sample climate:", climates[0]);
+
     const majorsMap = {};
     majors.forEach(m => {
-      const id = m.college_id;
-      if (!majorsMap[id]) majorsMap[id] = [];
-      majorsMap[id].push(m.major_name);
+      const id = m.college_id || m.id;
+      if (id) {
+        if (!majorsMap[id]) majorsMap[id] = [];
+        if (m.major_name) majorsMap[id].push(m.major_name);
+      }
     });
 
     const climateMap = {};
     climates.forEach(c => {
-      climateMap[c.region] = c.climate_type;
+      if (c.region) {
+        climateMap[c.region] = c.climate_type;
+      }
     });
 
     allColleges = colleges.map(col => {
       const region = col.region || "";
+      const collegeId = col.college_id || col.id || "";
       return {
         ...col,
-        majors: majorsMap[col.college_id] || [],
+        // Support standard fields safely
+        name: col.name || col.college_name || "Unnamed College",
+        location: col.location || "Unknown",
+        region: region,
+        size: col.size || "Unknown",
+        ranking_tier: col.ranking_tier || "N/A",
+        campus_life: col.campus_life || "N/A",
+        academic_rigor: col.academic_rigor || "N/A",
+        tuition_out_state: col.tuition_out_state || "0",
+        majors: majorsMap[collegeId] || [],
         climate: climateMap[region] || "Moderate"
       };
     });
@@ -140,6 +171,7 @@ async function init() {
     setupEventListeners();
   } catch (err) {
     console.error("Error initializing application: ", err);
+    resultsContainer.innerHTML = `<p class="no-results" style="color: red;"><b>Error loading application:</b> ${err.message}<br>Please check browser console for details.</p>`;
   }
 }
 
@@ -173,7 +205,15 @@ function populateDropdowns() {
 
 function populateSelect(id, items) {
   const select = document.getElementById(id);
+  if (!select) return;
+  
+  // Clear any existing options except first "All ..."
+  while (select.options.length > 1) {
+    select.remove(1);
+  }
+  
   items.forEach(item => {
+    if (!item) return;
     const option = document.createElement('option');
     option.value = item;
     option.textContent = item;
@@ -188,20 +228,29 @@ function setupEventListeners() {
     'campus-life-filter', 'rigor-filter'
   ];
   filters.forEach(id => {
-    document.getElementById(id).addEventListener('input', applyFilters);
+    const el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('input', applyFilters);
+    }
   });
 
-  document.getElementById('reset-btn').addEventListener('click', () => {
-    document.getElementById('search-input').value = '';
-    filters.slice(1).forEach(id => {
-      document.getElementById(id).value = '';
+  const resetBtn = document.getElementById('reset-btn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      const searchInput = document.getElementById('search-input');
+      if (searchInput) searchInput.value = '';
+      filters.slice(1).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      applyFilters();
     });
-    applyFilters();
-  });
+  }
 }
 
 function applyFilters() {
-  const queryText = document.getElementById('search-input').value.trim();
+  const searchInput = document.getElementById('search-input');
+  const queryText = searchInput ? searchInput.value.trim() : "";
   const maxTuitionLimit = parseMaxTuitionFromQuery(queryText);
   const queryClues = extractQueryClues(queryText);
 
@@ -272,6 +321,7 @@ function applyFilters() {
 
 function renderColleges(colleges) {
   const container = document.getElementById('results');
+  if (!container) return;
   container.innerHTML = '';
 
   if (colleges.length === 0) {
@@ -282,10 +332,13 @@ function renderColleges(colleges) {
   colleges.forEach(col => {
     const card = document.createElement('div');
     card.className = 'college-card';
+    const tuitionVal = parseInt(col.tuition_out_state);
+    const displayTuition = isNaN(tuitionVal) ? "N/A" : `$` + tuitionVal.toLocaleString();
+    
     card.innerHTML = `
       <h2>${col.name}</h2>
       <div class="location">${col.location} (${col.region})</div>
-      <div class="tuition">Out-of-State Tuition: $${parseInt(col.tuition_out_state).toLocaleString()}</div>
+      <div class="tuition">Out-of-State Tuition: ${displayTuition}</div>
 
       <div class="details">
         <span><strong>Size:</strong> ${col.size}</span>

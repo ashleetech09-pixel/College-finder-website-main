@@ -1507,10 +1507,6 @@ async function init() {
     climateRows = FALLBACK_CLIMATE;
   }
 
-
-  console.log("Loaded rows -> colleges:", collegesRows.length, "majors:", majorsRows.length, "climate:", climateRows.length);
-  if (collegesRows.length) console.log("Sample college row keys:", Object.keys(collegesRows[0]), collegesRows[0]);
-
   const majorsByCollege = new Map();
   majorsRows.forEach(m => {
     const id = String(m.college_id || m.id || "").trim();
@@ -1722,19 +1718,4 @@ function renderColleges(colleges) {
   });
 }
 
-if (document.readyState === "loading") {
-  function startApp() {
-  if (document.getElementById("results")) {
-    init();
-  } else {
-    setTimeout(startApp, 50);
-  }
-}
-if (document.readyState === "loading") {
-  window.addEventListener("DOMContentLoaded", startApp);
-} else {
-  startApp();
-}
-} else {
-  init();
-}
+window.addEventListener("DOMContentLoaded", init);

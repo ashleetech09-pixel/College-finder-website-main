@@ -122,3 +122,19 @@ button:hover {
   color: #4b5563;
   padding: 24px;
 }
+
+
+/* TEST: Darken only college card titles */
+#results h2,
+#results h3,
+.college-card h2,
+.college-card h3,
+.college-card .card-title,
+.college-card .college-name,
+.school-card h2,
+.school-card h3,
+.school-card .card-title,
+.school-card .school-name {
+  color: #0b1324 !important;
+  font-weight: 700 !important;
+}

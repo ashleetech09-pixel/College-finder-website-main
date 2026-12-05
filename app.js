@@ -1718,4 +1718,4 @@ function renderColleges(colleges) {
   });
 }
 
-if (document.readyState === "loading") { window.addEventListener("DOMContentLoaded", init); } else { init(); }
+window.addEventListener("DOMContentLoaded", init);

@@ -109,10 +109,12 @@ async function init() {
   try {
     resultsContainer.innerHTML = '<p class="no-results">Loading CSV datasets...</p>';
     
+    // Added cache-buster suffix to force browser cache bypass
+    const cacheBuster = `?t=${Date.now()}`;
     const [collegesRes, majorsRes, climateRes] = await Promise.all([
-      fetch('data/colleges.csv'),
-      fetch('data/majors.csv'),
-      fetch('data/region_climate.csv')
+      fetch('data/colleges.csv' + cacheBuster),
+      fetch('data/majors.csv' + cacheBuster),
+      fetch('data/region_climate.csv' + cacheBuster)
     ]);
 
     if (!collegesRes.ok || !majorsRes.ok || !climateRes.ok) {

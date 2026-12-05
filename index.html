@@ -22,11 +22,12 @@
       <select id="ranking-filter"><option value="">All Rankings</option></select>
       <select id="campus-life-filter"><option value="">All Campus Life</option></select>
       <select id="rigor-filter"><option value="">All Course Rigor</option></select>
-      <input type="number" id="max-tuition-filter" min="0" step="500" placeholder="Max annual tuition ($)" />
-      <button type="button" id="reset-filters-btn">Reset Filters</button>
+      <button id="reset-btn">Reset Filters</button>
     </section>
 
-    <section id="results"></section>
+    <section id="results">
+      <!-- Results will be dynamically populated here via JS -->
+    </section>
   </main>
 
   <script src="app.js"></script>

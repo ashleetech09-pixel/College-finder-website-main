@@ -1,35 +1,38 @@
-// Semantic filtering constants
 const SIZE_CLUES = {
-  Small: ["small", "tiny", "under 5000", "under 5k", "less than 5000", "less than 5k"],
-  Medium: ["medium", "moderate", "5000-15000", "5k-15k", "mid-size", "midsize"],
-  Large: ["large", "big", "huge", "over 15000", "over 15k", "greater than 15000", "greater than 15k"]
+  Small: ["small", "tiny", "intimate", "under 5000", "under 5k", "less than 5000", "less than 5k"],
+  Medium: ["medium", "moderate", "mid-size", "midsize", "5000-15000", "5k-15k"],
+  Large: ["large", "big", "huge", "massive", "over 15000", "over 15k"]
 };
 
 const REGION_CLUES = {
-  Northeast: ["northeast", "east coast", "ne"],
-  Midwest: ["midwest", "mw"],
-  South: ["south", "southern"],
+  Northeast: ["northeast", "new england", "east coast"],
+  Southeast: ["southeast", "south", "southern"],
+  Midwest: ["midwest", "great lakes"],
+  Southwest: ["southwest", "southwestern"],
   West: ["west", "west coast", "pacific"]
 };
 
 const CLIMATE_CLUES = {
-  "Cold & Four-Season": ["cold", "snow", "four seasons", "winter", "chilly"],
-  "Warm & Sunny": ["warm", "sunny", "hot", "tropical", "mild", "beach"]
+  "Cold & Four-Season": ["cold", "snow", "four-season", "four season", "four seasons", "winter"],
+  "Warm & Humid": ["humid", "warm and humid", "tropical"],
+  "Warm & Dry": ["warm and dry", "dry", "mild"],
+  "Hot & Sunny": ["hot", "sunny", "warm"],
+  "Cool & Rainy": ["rainy", "rain", "cool"]
 };
 
 const RIGOR_CLUES = {
-  "Very High": ["very rigorous", "challenging", "intense", "very high", "ivy league level"],
-  High: ["rigorous", "hard", "high rigor"],
-  Moderate: ["moderate", "balanced", "medium rigor"]
+  "Very High": ["very high", "very rigorous", "intense", "heavy workload"],
+  High: ["high", "rigorous", "challenging", "demanding"],
+  Moderate: ["moderate", "balanced", "manageable"]
 };
 
 const CAMPUS_LIFE_CLUES = {
-  Vibrant: ["vibrant", "active", "party", "social", "spirited", "greeklife"],
-  Balanced: ["balanced", "studious but social", "moderate campus life"],
-  Quiet: ["quiet", "focused", "academic priority", "studious"]
+  "Vibrant & Active": ["vibrant", "active", "social", "lively", "spirited"],
+  "Greek & Athletics": ["greek", "athletics", "sports", "frat", "sorority"],
+  "City-Integrated": ["city", "urban", "downtown"],
+  "Quiet & Tight-Knit": ["quiet", "tight-knit", "tight knit", "close-knit", "studious", "focused"]
 };
 
-// Embedded fallback data compiled from actual CSVs if fetch fails
 const FALLBACK_COLLEGES = [
   {
     "college_id": 1,
@@ -1151,149 +1154,395 @@ const FALLBACK_CLIMATE = [
     "avg_summer_f": 66
   }
 ];
+const SERVER_CLIMATE_BY_STATE = {
+  "AL": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "AK": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "AZ": {
+    "region": "Southwest",
+    "climate_tag": "Hot & Sunny"
+  },
+  "AR": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "CA": {
+    "region": "West",
+    "climate_tag": "Warm & Dry"
+  },
+  "CO": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "CT": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "DE": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "DC": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "FL": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "GA": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "HI": {
+    "region": "West",
+    "climate_tag": "Warm & Dry"
+  },
+  "ID": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "IL": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "IN": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "IA": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "KS": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "KY": {
+    "region": "Southeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "LA": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "ME": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MD": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MA": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MI": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MN": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MS": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "MO": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "MT": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "NE": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "NV": {
+    "region": "West",
+    "climate_tag": "Warm & Dry"
+  },
+  "NH": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "NJ": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "NM": {
+    "region": "Southwest",
+    "climate_tag": "Warm & Dry"
+  },
+  "NY": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "NC": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "ND": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "OH": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "OK": {
+    "region": "Southwest",
+    "climate_tag": "Warm & Humid"
+  },
+  "OR": {
+    "region": "West",
+    "climate_tag": "Cool & Rainy"
+  },
+  "PA": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "RI": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "SC": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "SD": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "TN": {
+    "region": "Southeast",
+    "climate_tag": "Warm & Humid"
+  },
+  "TX": {
+    "region": "Southwest",
+    "climate_tag": "Hot & Sunny"
+  },
+  "UT": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "VT": {
+    "region": "Northeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "VA": {
+    "region": "Southeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "WA": {
+    "region": "West",
+    "climate_tag": "Cool & Rainy"
+  },
+  "WV": {
+    "region": "Southeast",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "WI": {
+    "region": "Midwest",
+    "climate_tag": "Cold & Four-Season"
+  },
+  "WY": {
+    "region": "West",
+    "climate_tag": "Cold & Four-Season"
+  }
+};
+
+let allColleges = [];
 
 function parseCSV(text) {
-  const lines = text.split(/?
-/).map(line => line.trim()).filter(line => line.length > 0);
-  if (lines.length === 0) return [];
+  const lines = text
+    .split(/\r?\n/)
+    .map(line => line.trim())
+    .filter(line => line.length > 0);
+  if (lines.length < 2) return [];
 
-  const headers = lines[0].split(",").map(h => h.trim().replace(/^﻿/, ""));
-  console.log("Parsed Headers:", headers);
-
+  const headers = splitCSVLine(lines[0]).map(h => h.trim().replace(/^\uFEFF/, ""));
   return lines.slice(1).map(line => {
-    const values = [];
-    let current = "";
-    let inQuotes = false;
-    for (let i = 0; i < line.length; i++) {
-      const char = line[i];
-      if (char === '"') {
-        inQuotes = !inQuotes;
-      } else if (char === ',' && !inQuotes) {
-        values.push(current.trim());
-        current = "";
-      } else {
-        current += char;
-      }
-    }
-    values.push(current.trim());
-    const obj = {};
-    headers.forEach((header, index) => {
-      obj[header] = values[index] !== undefined ? values[index].replace(/^"|"$/g, '').trim() : "";
+    const values = splitCSVLine(line);
+    const row = {};
+    headers.forEach((header, idx) => {
+      row[header] = (values[idx] ?? "").trim().replace(/^"|"$/g, "");
     });
-    return obj;
+    return row;
   });
 }
 
-function parseMaxTuitionFromQuery(query) {
-  const patterns = [
-    /under\s*\$?(\d+)\s*k/i,
-    /below\s*\$?(\d+)\s*k/i,
-    /<\s*\$?(\d+)\s*k/i,
-    /under\s*\$?(\d+)/i,
-    /below\s*\$?(\d+)/i,
-    /<\s*\$?(\d+)/
-  ];
-  for (const pattern of patterns) {
-    const match = query.match(pattern);
-    if (match) {
-      const value = parseInt(match[1]);
-      return value < 1000 ? value * 1000 : value;
+function splitCSVLine(line) {
+  const out = [];
+  let current = "";
+  let inQuotes = false;
+
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        current += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === "," && !inQuotes) {
+      out.push(current);
+      current = "";
+    } else {
+      current += ch;
     }
+  }
+  out.push(current);
+  return out;
+}
+
+function parseMaxTuitionFromQuery(query) {
+  const match = query.match(/(?:under|below|max|maximum|less than|up to)?\s*\$?\s*([\d,]+(?:\.\d+)?)\s*(k)?/i);
+  if (match) {
+    const hasBudgetContext = /\b(under|below|max|maximum|tuition|cost|budget|less than|up to|\$|\dk)\b/i.test(query);
+    const num = Number(match[1].replace(/,/g, ""));
+    if (hasBudgetContext && Number.isFinite(num) && num > 0) {
+      const hasK = Boolean(match[2]);
+      return hasK || num < 200 ? Math.round(num * 1000) : Math.round(num);
+    }
+  }
+  if (/\b(cheap|affordable|inexpensive|low cost|budget)\b/i.test(query)) {
+    return 20000;
   }
   return null;
 }
 
 function extractQueryClues(query) {
-  const clues = {};
-  const checkClues = (clueMap, key) => {
-    for (const [category, keywords] of Object.entries(clueMap)) {
-      for (const keyword of keywords) {
-        if (query.toLowerCase().includes(keyword)) {
-          clues[key] = category;
-          return;
-        }
+  const q = query.toLowerCase();
+  const clues = {
+    size: null,
+    region: null,
+    climate: null,
+    rigor: null,
+    campusLife: null,
+    maxTuition: parseMaxTuitionFromQuery(q)
+  };
+
+  const matchMap = (map, key) => {
+    for (const [label, phrases] of Object.entries(map)) {
+      if (phrases.some(p => q.includes(p))) {
+        clues[key] = label;
+        return;
       }
     }
   };
-  checkClues(SIZE_CLUES, 'size');
-  checkClues(REGION_CLUES, 'region');
-  checkClues(CLIMATE_CLUES, 'climate');
-  checkClues(RIGOR_CLUES, 'rigor');
-  checkClues(CAMPUS_LIFE_CLUES, 'campusLife');
+
+  matchMap(SIZE_CLUES, "size");
+  matchMap(REGION_CLUES, "region");
+  matchMap(CLIMATE_CLUES, "climate");
+  matchMap(RIGOR_CLUES, "rigor");
+  matchMap(CAMPUS_LIFE_CLUES, "campusLife");
   return clues;
 }
 
-let allColleges = [];
+function stripMatchedClues(query) {
+  return query
+    .toLowerCase()
+    .replace(/(?:under|below|max|maximum|less than|up to)?\s*\$?\s*[\d,]+(?:\.\d+)?\s*k?\b/gi, " ")
+    .replace(/\b(cheap|affordable|inexpensive|low cost|budget|tuition|cost)\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function buildClimateLookup(climateRows) {
+  const lookup = { ...SERVER_CLIMATE_BY_STATE };
+  climateRows.forEach(r => {
+    const st = String(r.state || "").trim().toUpperCase();
+    if (!st) return;
+    lookup[st] = {
+      region: String(r.region || lookup[st]?.region || "").trim(),
+      climate_tag: String(r.climate_tag || r.climate_type || lookup[st]?.climate_tag || "Moderate").trim()
+    };
+  });
+  return lookup;
+}
 
 async function init() {
-  const resultsContainer = document.getElementById('results');
-  let colleges, majors, climates;
+  const resultsEl = document.getElementById("results");
+  let collegesRows, majorsRows, climateRows;
 
   try {
-    resultsContainer.innerHTML = '<p class="no-results">Loading datasets...</p>';
-    const cacheBuster = `?t=${Date.now()}`;
-
-    // Attempt dynamic fetch first
-    const [collegesRes, majorsRes, climateRes] = await Promise.all([
-      fetch('data/colleges.csv' + cacheBuster),
-      fetch('data/majors.csv' + cacheBuster),
-      fetch('data/region_climate.csv' + cacheBuster)
+    if (resultsEl) {
+      resultsEl.innerHTML = '<p class="no-results">Loading datasets...</p>';
+    }
+    const bust = `?t=${Date.now()}`;
+    const [cRes, mRes, clRes] = await Promise.all([
+      fetch("data/colleges.csv" + bust),
+      fetch("data/majors.csv" + bust),
+      fetch("data/region_climate.csv" + bust)
     ]);
 
-    if (!collegesRes.ok || !majorsRes.ok || !climateRes.ok) {
-      throw new Error("Fetch status error");
+    if (!cRes.ok || !mRes.ok || !clRes.ok) {
+      throw new Error("CSV fetch failed");
     }
 
-    const collegesText = await collegesRes.text();
-    const majorsText = await majorsRes.text();
-    const climateText = await climateRes.text();
+    const [cText, mText, clText] = await Promise.all([
+      cRes.text(),
+      mRes.text(),
+      clRes.text()
+    ]);
 
-    colleges = parseCSV(collegesText);
-    majors = parseCSV(majorsText);
-    climates = parseCSV(climateText);
-    console.log("Successfully loaded data from CSV files.");
+    collegesRows = parseCSV(cText);
+    majorsRows = parseCSV(mText);
+    climateRows = parseCSV(clText);
   } catch (err) {
-    console.warn("Could not fetch CSV directly. Reverting to pre-compiled dataset.", err);
-    colleges = FALLBACK_COLLEGES;
-    majors = FALLBACK_MAJORS;
-    climates = FALLBACK_CLIMATE;
+    console.warn("Using embedded fallback dataset:", err);
+    collegesRows = FALLBACK_COLLEGES;
+    majorsRows = FALLBACK_MAJORS;
+    climateRows = FALLBACK_CLIMATE;
   }
 
-  const majorsMap = {};
-  majors.forEach(m => {
-    const id = m.college_id || m.id;
-    if (id) {
-      if (!majorsMap[id]) majorsMap[id] = [];
-      const name = m.major || m.major_name || "";
-      if (name) majorsMap[id].push(name);
-    }
+  const majorsByCollege = new Map();
+  majorsRows.forEach(m => {
+    const id = String(m.college_id || m.id || "").trim();
+    const majorName = String(m.major || m.major_name || "").trim();
+    if (!id || !majorName) return;
+    if (!majorsByCollege.has(id)) majorsByCollege.set(id, []);
+    const list = majorsByCollege.get(id);
+    if (!list.includes(majorName)) list.push(majorName);
   });
 
-  const climateMap = {};
-  climates.forEach(c => {
-    if (c.region) {
-      climateMap[c.region] = c.climate_tag || c.climate_type || "Moderate";
-    }
-  });
+  const climateLookup = buildClimateLookup(climateRows);
 
-  allColleges = colleges.map(col => {
-    const region = col.region || "";
-    const collegeId = col.college_id || col.id || "";
-    const tuition = col.tuition_annual || col.tuition_out_state || "0";
-    const rigor = col.course_rigor || col.academic_rigor || "N/A";
+  allColleges = collegesRows.map(col => {
+    const id = String(col.college_id || col.id || "").trim();
+    const stateCode = String(col.state || "").trim().toUpperCase();
+    const stateClimate = climateLookup[stateCode] || {};
+
+    const region = String(col.region || stateClimate.region || "").trim();
+    const climate = String(col.climate_tag || col.climate || stateClimate.climate_tag || "Moderate").trim();
+    const rawTuition = String(col.tuition_annual || col.tuition_out_state || col.tuition || "").replace(/[^0-9.]/g, "");
+    const tuitionNum = Number(rawTuition);
+    const rigor = String(col.course_rigor || col.academic_rigor || "").trim();
 
     return {
-      ...col,
-      name: col.name || col.college_name || "Unnamed College",
-      location: col.city && col.state ? `${col.city}, ${col.state}` : (col.location || "Unknown"),
-      region: region,
-      size: col.size || "Unknown",
-      ranking_tier: col.ranking_tier || "N/A",
-      campus_life: col.campus_life || "N/A",
+      name: String(col.name || col.college_name || "Unnamed College").trim(),
+      city: String(col.city || "").trim(),
+      state: stateCode,
+      location: [col.city, stateCode].filter(Boolean).join(", ") || "Unknown",
+      region,
+      climate,
+      size: String(col.size || "").trim(),
+      ranking_tier: String(col.ranking_tier || "").trim(),
+      campus_life: String(col.campus_life || "").trim(),
       academic_rigor: rigor,
-      tuition_out_state: tuition,
-      majors: majorsMap[collegeId] || [],
-      climate: climateMap[region] || col.climate || "Moderate"
+      tuition_annual: Number.isFinite(tuitionNum) && tuitionNum > 0 ? tuitionNum : 0,
+      majors: majorsByCollege.get(id) || []
     };
   });
 
@@ -1303,71 +1552,64 @@ async function init() {
 }
 
 function populateDropdowns() {
-  const regions = new Set();
-  const climates = new Set();
-  const majors = new Set();
-  const sizes = new Set();
-  const rankings = new Set();
-  const campusLifes = new Set();
-  const rigors = new Set();
-
-  allColleges.forEach(c => {
-    if (c.region) regions.add(c.region);
-    if (c.climate) climates.add(c.climate);
-    if (c.size) sizes.add(c.size);
-    if (c.ranking_tier) rankings.add(c.ranking_tier);
-    if (c.campus_life) campusLifes.add(c.campus_life);
-    if (c.academic_rigor) rigors.add(c.academic_rigor);
-    c.majors.forEach(m => majors.add(m));
-  });
-
-  populateSelect('region-filter', Array.from(regions).sort());
-  populateSelect('climate-filter', Array.from(climates).sort());
-  populateSelect('major-filter', Array.from(majors).sort());
-  populateSelect('size-filter', Array.from(sizes).sort());
-  populateSelect('ranking-filter', Array.from(rankings).sort());
-  populateSelect('campus-life-filter', Array.from(campusLifes).sort());
-  populateSelect('rigor-filter', Array.from(rigors).sort());
+  populateSelect("region-filter", allColleges.map(c => c.region));
+  populateSelect("climate-filter", allColleges.map(c => c.climate));
+  populateSelect("major-filter", allColleges.flatMap(c => c.majors));
+  populateSelect("size-filter", allColleges.map(c => c.size));
+  populateSelect("ranking-filter", allColleges.map(c => c.ranking_tier));
+  populateSelect("campus-life-filter", allColleges.map(c => c.campus_life));
+  populateSelect("rigor-filter", allColleges.map(c => c.academic_rigor));
 }
 
-function populateSelect(id, items) {
+function populateSelect(id, values) {
   const select = document.getElementById(id);
   if (!select) return;
 
-  while (select.options.length > 1) {
-    select.remove(1);
-  }
+  const firstOption = select.options[0];
+  select.innerHTML = "";
+  if (firstOption) select.appendChild(firstOption);
 
-  items.forEach(item => {
-    if (!item) return;
-    const option = document.createElement('option');
-    option.value = item;
-    option.textContent = item;
-    select.appendChild(option);
-  });
+  [...new Set(values.filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b))
+    .forEach(val => {
+      const opt = document.createElement("option");
+      opt.value = val;
+      opt.textContent = val;
+      select.appendChild(opt);
+    });
+}
+
+function getValueSafe(id) {
+  const el = document.getElementById(id);
+  return el ? el.value : "";
 }
 
 function setupEventListeners() {
-  const filters = [
-    'search-input', 'region-filter', 'climate-filter',
-    'major-filter', 'size-filter', 'ranking-filter',
-    'campus-life-filter', 'rigor-filter'
+  const ids = [
+    "search-input",
+    "region-filter",
+    "climate-filter",
+    "major-filter",
+    "size-filter",
+    "ranking-filter",
+    "campus-life-filter",
+    "rigor-filter"
   ];
-  filters.forEach(id => {
+
+  ids.forEach(id => {
     const el = document.getElementById(id);
     if (el) {
-      el.addEventListener('input', applyFilters);
+      el.addEventListener("input", applyFilters);
+      el.addEventListener("change", applyFilters);
     }
   });
 
-  const resetBtn = document.getElementById('reset-btn');
+  const resetBtn = document.getElementById("reset-btn");
   if (resetBtn) {
-    resetBtn.addEventListener('click', () => {
-      const searchInput = document.getElementById('search-input');
-      if (searchInput) searchInput.value = '';
-      filters.slice(1).forEach(id => {
+    resetBtn.addEventListener("click", () => {
+      ids.forEach(id => {
         const el = document.getElementById(id);
-        if (el) el.value = '';
+        if (el) el.value = "";
       });
       applyFilters();
     });
@@ -1375,57 +1617,38 @@ function setupEventListeners() {
 }
 
 function applyFilters() {
-  const searchInput = document.getElementById('search-input');
-  const queryText = searchInput ? searchInput.value.trim() : "";
-  const maxTuitionLimit = parseMaxTuitionFromQuery(queryText);
-  const queryClues = extractQueryClues(queryText);
+  const rawQuery = getValueSafe("search-input").trim();
+  const clues = extractQueryClues(rawQuery);
+  const leftoverQuery = stripMatchedClues(rawQuery);
 
-  const selRegion = document.getElementById('region-filter').value;
-  const selClimate = document.getElementById('climate-filter').value;
-  const selMajor = document.getElementById('major-filter').value;
-  const selSize = document.getElementById('size-filter').value;
-  const selRanking = document.getElementById('ranking-filter').value;
-  const selCampus = document.getElementById('campus-life-filter').value;
-  const selRigor = document.getElementById('rigor-filter').value;
+  const selRegion = getValueSafe("region-filter") || clues.region || "";
+  const selClimate = getValueSafe("climate-filter") || clues.climate || "";
+  const selMajor = getValueSafe("major-filter");
+  const selSize = getValueSafe("size-filter") || clues.size || "";
+  const selRanking = getValueSafe("ranking-filter");
+  const selCampus = getValueSafe("campus-life-filter") || clues.campusLife || "";
+  const selRigor = getValueSafe("rigor-filter") || clues.rigor || "";
+  const maxTuition = clues.maxTuition;
 
-  const cleanQuery = queryText.toLowerCase()
-    .replace(/under\s*\$?(\d+)\s*k?/i, '')
-    .replace(/below\s*\$?(\d+)\s*k?/i, '')
-    .replace(/<\s*\$?(\d+)\s*k?/i, '')
-    .trim();
+  const hasAnyClue = Boolean(
+    clues.size || clues.region || clues.climate || clues.rigor || clues.campusLife || maxTuition !== null
+  );
 
   const filtered = allColleges.filter(col => {
-    if (selRegion && col.region !== selRegion) return false;
-    if (selClimate && col.climate !== selClimate) return false;
-    if (selSize && col.size !== selSize) return false;
-    if (selRanking && col.ranking_tier !== selRanking) return false;
-    if (selCampus && col.campus_life !== selCampus) return false;
-    if (selRigor && col.academic_rigor !== selRigor) return false;
+    if (selRegion && col.region.toLowerCase() !== selRegion.toLowerCase()) return false;
+    if (selClimate && col.climate.toLowerCase() !== selClimate.toLowerCase()) return false;
+    if (selSize && col.size.toLowerCase() !== selSize.toLowerCase()) return false;
+    if (selRanking && col.ranking_tier.toLowerCase() !== selRanking.toLowerCase()) return false;
+    if (selCampus && col.campus_life.toLowerCase() !== selCampus.toLowerCase()) return false;
+    if (selRigor && col.academic_rigor.toLowerCase() !== selRigor.toLowerCase()) return false;
     if (selMajor && !col.majors.includes(selMajor)) return false;
 
-    if (maxTuitionLimit !== null) {
-      const colTuition = parseInt(col.tuition_out_state || "0");
-      if (colTuition > maxTuitionLimit) return false;
+    if (maxTuition !== null && col.tuition_annual > 0 && col.tuition_annual > maxTuition) {
+      return false;
     }
 
-    const targetRegion = queryClues.region || null;
-    if (targetRegion && col.region !== targetRegion) return false;
-
-    const targetClimate = queryClues.climate || null;
-    if (targetClimate && col.climate !== targetClimate) return false;
-
-    const targetSize = queryClues.size || null;
-    if (targetSize && col.size !== targetSize) return false;
-
-    const targetRigor = queryClues.rigor || null;
-    if (targetRigor && col.academic_rigor !== targetRigor) return false;
-
-    const targetCampus = queryClues.campusLife || null;
-    if (targetCampus && col.campus_life !== targetCampus) return false;
-
-
-    if (cleanQuery) {
-      const searchFields = [
+    if (leftoverQuery && !hasAnyClue) {
+      const haystack = [
         col.name,
         col.location,
         col.region,
@@ -1433,54 +1656,66 @@ function applyFilters() {
         col.size,
         col.ranking_tier,
         col.campus_life,
-        col.academic_rigor
+        col.academic_rigor,
+        col.majors.join(" ")
       ].join(" ").toLowerCase();
 
-      const matchesFields = searchFields.includes(cleanQuery);
-      const matchesMajors = col.majors.some(m => m.toLowerCase().includes(cleanQuery));
-      if (!matchesFields && !matchesMajors) return false;
+      if (!haystack.includes(leftoverQuery)) return false;
     }
+
     return true;
   });
 
   renderColleges(filtered);
 }
 
-function renderColleges(colleges) {
-  const container = document.getElementById('results');
-  if (!container) return;
-  container.innerHTML = '';
+function escapeHTML(str) {
+  return String(str)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
 
-  if (colleges.length === 0) {
+function renderColleges(colleges) {
+  const container = document.getElementById("results");
+  if (!container) return;
+  container.innerHTML = "";
+
+  if (!colleges.length) {
     container.innerHTML = '<p class="no-results">No colleges match your filter selections.</p>';
     return;
   }
 
   colleges.forEach(col => {
-    const card = document.createElement('div');
-    card.className = 'college-card';
-    const tuitionVal = parseInt(col.tuition_out_state);
-    const displayTuition = isNaN(tuitionVal) ? "N/A" : `$` + tuitionVal.toLocaleString();
+    const card = document.createElement("article");
+    card.className = "college-card";
+
+    const tuitionText = col.tuition_annual > 0
+      ? `$${col.tuition_annual.toLocaleString()}/yr`
+      : "N/A";
+
+    const majorsHTML = col.majors.length
+      ? col.majors.map(m => `<span class="major-tag">${escapeHTML(m)}</span>`).join("")
+      : `<span class="major-tag">Majors listed in dataset</span>`;
 
     card.innerHTML = `
-      <h2>${col.name}</h2>
-      <div class="location">${col.location}</div>
-      <div class="tuition">Out-of-State Tuition: ${displayTuition}</div>
-
+      <h2>${escapeHTML(col.name)}</h2>
+      <div class="location">${escapeHTML(col.location)}</div>
+      <div class="tuition">Annual Tuition: ${escapeHTML(tuitionText)}</div>
       <div class="details">
-        <span><strong>Size:</strong> ${col.size}</span>
-        <span><strong>Climate:</strong> ${col.climate}</span>
-        <span><strong>Ranking:</strong> ${col.ranking_tier}</span>
-        <span><strong>Campus Life:</strong> ${col.campus_life}</span>
-        <span><strong>Rigor:</strong> ${col.academic_rigor}</span>
+        <span><strong>Size:</strong> ${escapeHTML(col.size || "N/A")}</span>
+        <span><strong>Climate:</strong> ${escapeHTML(col.climate || "N/A")}</span>
+        <span><strong>Ranking:</strong> ${escapeHTML(col.ranking_tier || "N/A")}</span>
+        <span><strong>Campus Life:</strong> ${escapeHTML(col.campus_life || "N/A")}</span>
+        <span><strong>Rigor:</strong> ${escapeHTML(col.academic_rigor || "N/A")}</span>
       </div>
-
-      <div class="majors-tags">
-        ${col.majors.map(m => `<span class="major-tag">${m}</span>`).join('')}
-      </div>
+      <div class="majors-tags">${majorsHTML}</div>
     `;
+
     container.appendChild(card);
   });
 }
 
-window.addEventListener('DOMContentLoaded', init);
+window.addEventListener("DOMContentLoaded", init);

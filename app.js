@@ -14,8 +14,7 @@ const REGION_CLUES = {
 
 const CLIMATE_CLUES = {
   "Cold & Four-Season": ["cold", "snow", "four seasons", "winter", "chilly"],
-  "Warm & Sunny": ["warm", "sunny", "hot", "tropical", "mild", "beach"],
-  "Warm & Humid": ["humid", "warm and humid"]
+  "Warm & Sunny": ["warm", "sunny", "hot", "tropical", "mild", "beach"]
 };
 
 const RIGOR_CLUES = {
@@ -1219,8 +1218,8 @@ function extractQueryClues(query) {
   checkClues(SIZE_CLUES, 'size');
   checkClues(REGION_CLUES, 'region');
   checkClues(CLIMATE_CLUES, 'climate');
-  checkClues(RIGOR_CLUES, 'academic_rigor');
-  checkClues(CAMPUS_LIFE_CLUES, 'campus_life');
+  checkClues(RIGOR_CLUES, 'rigor');
+  checkClues(CAMPUS_LIFE_CLUES, 'campusLife');
   return clues;
 }
 
@@ -1234,6 +1233,7 @@ async function init() {
     resultsContainer.innerHTML = '<p class="no-results">Loading datasets...</p>';
     const cacheBuster = `?t=${Date.now()}`;
 
+    // Attempt dynamic fetch first
     const [collegesRes, majorsRes, climateRes] = await Promise.all([
       fetch('data/colleges.csv' + cacheBuster),
       fetch('data/majors.csv' + cacheBuster),
@@ -1261,7 +1261,7 @@ async function init() {
 
   const majorsMap = {};
   majors.forEach(m => {
-    const id = String(m.college_id || m.id || "").trim();
+    const id = m.college_id || m.id;
     if (id) {
       if (!majorsMap[id]) majorsMap[id] = [];
       const name = m.major || m.major_name || "";
@@ -1271,21 +1271,19 @@ async function init() {
 
   const climateMap = {};
   climates.forEach(c => {
-    const stateKey = String(c.state || "").trim().toUpperCase();
-    if (stateKey) {
-      climateMap[stateKey] = c.climate_tag || c.climate_type || "Moderate";
+    if (c.region) {
+      climateMap[c.region] = c.climate_tag || c.climate_type || "Moderate";
     }
   });
 
   allColleges = colleges.map(col => {
     const region = col.region || "";
-    const collegeId = String(col.college_id || col.id || "").trim();
+    const collegeId = col.college_id || col.id || "";
     const tuition = col.tuition_annual || col.tuition_out_state || "0";
-    const stateVal = String(col.state || "").trim().toUpperCase();
     const rigor = col.course_rigor || col.academic_rigor || "N/A";
 
     return {
-      college_id: collegeId,
+      ...col,
       name: col.name || col.college_name || "Unnamed College",
       location: col.city && col.state ? `${col.city}, ${col.state}` : (col.location || "Unknown"),
       region: region,
@@ -1295,7 +1293,7 @@ async function init() {
       academic_rigor: rigor,
       tuition_out_state: tuition,
       majors: majorsMap[collegeId] || [],
-      climate: climateMap[stateVal] || col.climate || "Moderate"
+      climate: climateMap[region] || col.climate || "Moderate"
     };
   });
 
@@ -1359,7 +1357,6 @@ function setupEventListeners() {
     const el = document.getElementById(id);
     if (el) {
       el.addEventListener('input', applyFilters);
-      el.addEventListener('change', applyFilters);
     }
   });
 
@@ -1420,11 +1417,12 @@ function applyFilters() {
     const targetSize = queryClues.size || null;
     if (targetSize && col.size !== targetSize) return false;
 
-    const targetRigor = queryClues.academic_rigor || null;
+    const targetRigor = queryClues.rigor || null;
     if (targetRigor && col.academic_rigor !== targetRigor) return false;
 
-    const targetCampus = queryClues.campus_life || null;
+    const targetCampus = queryClues.campusLife || null;
     if (targetCampus && col.campus_life !== targetCampus) return false;
+
 
     if (cleanQuery) {
       const searchFields = [

@@ -1398,6 +1398,1336 @@ const FALLBACK_MAJORS = [
     "college_id": 12,
     "discipline_category": "Business & Analytics",
     "major": "Finance"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Applied Mathematics"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Engineering"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "History"
+  },
+  {
+    "college_id": 13,
+    "discipline_category": "",
+    "major": "Neuroscience"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Engineering"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Government"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Mathematics"
+  },
+  {
+    "college_id": 14,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 15,
+    "discipline_category": "",
+    "major": "History"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Electrical Engineering and Computer Sciences"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 16,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Bioengineering"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Chemical Engineering"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Physics"
+  },
+  {
+    "college_id": 17,
+    "discipline_category": "",
+    "major": "Architecture"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 18,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Neuroscience"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 19,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Artificial Intelligence"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Robotics"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Electrical and Computer Engineering"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Information Systems"
+  },
+  {
+    "college_id": 20,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 21,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 22,
+    "discipline_category": "",
+    "major": "Accounting"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 23,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Nursing"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Neuroscience"
+  },
+  {
+    "college_id": 24,
+    "discipline_category": "",
+    "major": "Chemistry"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "International Relations"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 25,
+    "discipline_category": "",
+    "major": "Public Policy"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Public Health"
+  },
+  {
+    "college_id": 26,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Commerce"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 27,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Electrical and Computer Engineering"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Communications"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 28,
+    "discipline_category": "",
+    "major": "Film and Television"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Bioengineering"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Cognitive Science"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 29,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Health Sciences"
+  },
+  {
+    "college_id": 30,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Electrical and Computer Engineering"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 31,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Industrial Engineering"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 32,
+    "discipline_category": "",
+    "major": "Cybersecurity"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Mathematics"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 33,
+    "discipline_category": "",
+    "major": "Film and Television"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Environmental Science"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 34,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Software Engineering"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 35,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Nursing"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Political Science"
+  },
+  {
+    "college_id": 36,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "International Relations"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 37,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Civil Engineering"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 38,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 39,
+    "discipline_category": "",
+    "major": "Industrial Engineering"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Physics"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 40,
+    "discipline_category": "",
+    "major": "Environmental Science"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Nursing"
+  },
+  {
+    "college_id": 41,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Communications"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 42,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Electrical and Computer Engineering"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Pharmacy"
+  },
+  {
+    "college_id": 43,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Cybersecurity"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 44,
+    "discipline_category": "",
+    "major": "Information Systems"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Bioengineering"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 45,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Cybersecurity"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Business Administration"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Bioengineering"
+  },
+  {
+    "college_id": 46,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Aerospace Engineering"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Industrial Engineering"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Civil Engineering"
+  },
+  {
+    "college_id": 47,
+    "discipline_category": "",
+    "major": "Data Science"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Optical Engineering"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Biomedical Engineering"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 48,
+    "discipline_category": "",
+    "major": "Music"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Industrial Engineering"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Civil Engineering"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Electrical Engineering"
+  },
+  {
+    "college_id": 49,
+    "discipline_category": "",
+    "major": "Economics"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Finance"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Biology"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Computer Science"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Risk Management"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Psychology"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Mechanical Engineering"
+  },
+  {
+    "college_id": 50,
+    "discipline_category": "",
+    "major": "Political Science"
   }
 ];
 const FALLBACK_CLIMATE = [

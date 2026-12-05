@@ -1439,7 +1439,7 @@ function applyFilters() {
       const matchesFields = searchFields.includes(cleanQuery);
       const matchesMajors = col.majors.some(m => m.toLowerCase().includes(cleanQuery));
       if (!matchesFields && !matchesMajors) return false;
-    } 
+    }
     return true;
   });
 

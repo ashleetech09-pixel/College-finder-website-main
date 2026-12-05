@@ -138,3 +138,58 @@ button:hover {
   color: #0b1324 !important;
   font-weight: 700 !important;
 }
+
+
+/* === EXACT FIX: Centered Blue Header & Dark Card Titles === */
+body > header {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%) !important;
+  color: #ffffff !important;
+  text-align: center !important;
+  padding: 28px 20px !important;
+  margin-bottom: 20px !important;
+  border-bottom: 3px solid #172554 !important;
+}
+
+body > header h1,
+body > header p {
+  color: #ffffff !important;
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Darken only the school name headings inside #results */
+#results h2,
+#results h3,
+#results .college-name,
+#results .school-name,
+#results .card-title {
+  color: #0b1324 !important;
+  font-weight: 700 !important;
+}
+
+/* === PERMANENT: Centered Blue Header & Dark Card Titles === */
+header,
+body > header {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%) !important;
+  color: #ffffff !important;
+  text-align: center !important;
+  padding: 28px 20px !important;
+  margin-bottom: 20px !important;
+}
+
+header h1,
+header p,
+body > header h1,
+body > header p {
+  color: #ffffff !important;
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.college-card > h2,
+#results .college-card h2 {
+  color: #0b1324 !important;
+  font-weight: 700 !important;
+}

@@ -138,33 +138,41 @@ async function init() {
       const id = m.college_id || m.id;
       if (id) {
         if (!majorsMap[id]) majorsMap[id] = [];
-        if (m.major_name) majorsMap[id].push(m.major_name);
+        if (m.major) {
+          majorsMap[id].push(m.major);
+        } else if (m.major_name) {
+          majorsMap[id].push(m.major_name);
+        }
       }
     });
 
     const climateMap = {};
     climates.forEach(c => {
       if (c.region) {
-        climateMap[c.region] = c.climate_type;
+        climateMap[c.region] = c.climate_tag || c.climate_type || "Moderate";
       }
     });
 
     allColleges = colleges.map(col => {
       const region = col.region || "";
       const collegeId = col.college_id || col.id || "";
+      
+      // Translate columns if they differ in your CSV file
+      const tuition = col.tuition_annual || col.tuition_out_state || "0";
+      const rigor = col.course_rigor || col.academic_rigor || "N/A";
+      
       return {
         ...col,
-        // Support standard fields safely
         name: col.name || col.college_name || "Unnamed College",
-        location: col.location || "Unknown",
+        location: col.city && col.state ? `${col.city}, ${col.state}` : (col.location || "Unknown"),
         region: region,
         size: col.size || "Unknown",
         ranking_tier: col.ranking_tier || "N/A",
         campus_life: col.campus_life || "N/A",
-        academic_rigor: col.academic_rigor || "N/A",
-        tuition_out_state: col.tuition_out_state || "0",
+        academic_rigor: rigor,
+        tuition_out_state: tuition,
         majors: majorsMap[collegeId] || [],
-        climate: climateMap[region] || "Moderate"
+        climate: climateMap[region] || col.climate || "Moderate"
       };
     });
 
@@ -339,7 +347,7 @@ function renderColleges(colleges) {
     
     card.innerHTML = `
       <h2>${col.name}</h2>
-      <div class="location">${col.location} (${col.region})</div>
+      <div class="location">${col.location}</div>
       <div class="tuition">Out-of-State Tuition: ${displayTuition}</div>
 
       <div class="details">
